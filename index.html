@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="McDonald's Wrap of the Day Tuesday: Full nutritional guide, calorie breakdown, and allergen information for the BBQ & Bacon Wrap.">
+    <title>McDonald's Wrap of the Day Tuesday | Nutrition Guide</title>
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --mcd-red: #DA291C;
+            --mcd-yellow: #FFC72C;
+            --text-dark: #292929;
+            --text-light: #555555;
+            --bg-light: #f9f9f9;
+            --white: #ffffff;
+            --border-color: #e0e0e0;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --radius: 8px;
+            --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+        }
+
+        a {
+            color: var(--mcd-red);
+            text-decoration: none;
+            transition: color 0.2s;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #b01b1b;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--mcd-red);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-dark);
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: var(--mcd-red);
+            text-decoration: none;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* --- MAIN CONTENT LAYOUT --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            background-color: var(--white);
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            border-bottom: 3px solid var(--mcd-yellow);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: var(--text-light);
+        }
+
+        /* --- IMAGES --- */
+        .food-image {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius);
+            margin: 1.5rem 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: block;
+        }
+
+        /* --- TABLES --- */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 500px; /* Ensures table doesn't squash too much */
+        }
+
+        th {
+            background-color: var(--text-dark);
+            color: var(--white);
+            text-align: left;
+            padding: 12px 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+
+        /* --- FAQ SECTION --- */
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            display: block;
+        }
+
+        /* --- AUTHOR SECTION --- */
+        .author-box {
+            background-color: #fff8e1; /* Light yellow tint */
+            padding: 2rem;
+            border-radius: var(--radius);
+            border-left: 5px solid var(--mcd-yellow);
+            margin-top: 4rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            background-color: var(--mcd-red);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .author-info h3 {
+            margin-top: 0;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .author-info p {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .social-link {
+            font-weight: 700;
+            color: var(--mcd-red);
+            font-size: 0.9rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--text-dark);
+            color: #999;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-wrap: wrap;
+            }
+            
+            nav {
+                display: none; /* Hidden by default on mobile for simplicity in static site */
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .author-box {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            /* Show nav if needed, or keep simple static layout */
+            .nav-desktop {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+            nav {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Wrap<span>OfTheDay</span></a>
+            <button class="mobile-menu-btn" onclick="document.querySelector('nav').style.display = document.querySelector('nav').style.display === 'block' ? 'none' : 'block'">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#nutrition">Nutrition</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#author">Author</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <h1>McDonald's Wrap of the Day Tuesday: Calories & Nutritional Guide</h1>
+
+        <p>Every Tuesday, millions of <a href="https://en.wikipedia.org/wiki/McDonald%27s" target="_blank" rel="noopener noreferrer">McDonald's</a> fans across the UK wonder what wrap is on offer and whether it fits their dietary goals. Without the right information, it can be tough to decide between the crispy and grilled options or know exactly what you are eating.</p>
+        
+        <p>That is exactly why we created this guide. Here you will find the complete calorie count, nutritional breakdown, ingredient details, and allergen info for McDonald's Wrap of the Day Tuesday so you can order with full confidence.</p>
+
+        <h2>What Wrap Does McDonald's Serve on Tuesday?</h2>
+        <p>On Tuesday, <a href="https://www.mcdonalds.com/gb/en-gb.html" target="_blank" rel="noopener noreferrer">McDonald's UK</a> offers the <strong>BBQ & Bacon Wrap</strong> as the Wrap of the Day. This wrap comes in two versions: Crispy and Grilled. Both are filled with smoky BBQ sauce, cool mayo, bacon, a tomato slice, and fresh lettuce, all wrapped inside a soft toasted tortilla.</p>
+        
+        <p>The BBQ & Bacon Wrap is also available as the Wrap of the Day on Thursday. If you want to see the full <a href="https://wrapofthedaymcdonalds.co.uk/" rel="dofollow">weekly schedule of McDonald's wrap in UK</a>, you can plan your meals for every day of the week.</p>
+
+        <h2>Crispy BBQ & Bacon Wrap: Full Nutritional Breakdown</h2>
+        
+        <img src="https://s7d1.scene7.com/is/image/mcdonalds/mcdonalds-The-BBQ-Chicken-Bacon-One-Crispy-Feb-Promo:product-header-desktop?wid=829&hei=455&dpr=off" alt="Crispy BBQ & Bacon Wrap from McDonald's" class="food-image">
+
+        <p>The crispy version features Chicken Selects strips coated in a seasoned batter. It delivers a satisfying crunch along with the smoky and creamy flavours of the sauce and mayo. This version contains <strong>477 kcal</strong> per serving.</p>
+
+        <h3 id="nutrition">Nutritional Information (Crispy)</h3>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Per Portion</th>
+                        <th>% RI (Adult)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Energy (kcal)</td>
+                        <td>477</td>
+                        <td>24%</td>
+                    </tr>
+                    <tr>
+                        <td>Protein</td>
+                        <td>23g</td>
+                        <td>47%</td>
+                    </tr>
+                    <tr>
+                        <td>Fat</td>
+                        <td>18g</td>
+                        <td>25%</td>
+                    </tr>
+                    <tr>
+                        <td>Saturated Fat</td>
+                        <td>2.4g</td>
+                        <td>12%</td>
+                    </tr>
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>54g</td>
+                        <td>21%</td>
+                    </tr>
+                    <tr>
+                        <td>Sugar</td>
+                        <td>5.5g</td>
+                        <td>6%</td>
+                    </tr>
+                    <tr>
+                        <td>Fibre</td>
+                        <td>4.5g</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Salt</td>
+                        <td>2.1g</td>
+                        <td>35%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Calorie Breakdown by Ingredient (Crispy)</h3>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Calories (kcal)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chicken Selects</td>
+                        <td>244</td>
+                    </tr>
+                    <tr>
+                        <td>Tortilla</td>
+                        <td>170</td>
+                    </tr>
+                    <tr>
+                        <td>Cool Mayo</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>Smoky BBQ Sauce</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>Bacon</td>
+                        <td>23</td>
+                    </tr>
+                    <tr>
+                        <td>Tomato Slice</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Lettuce</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Grilled BBQ & Bacon Wrap: Full Nutritional Breakdown</h2>
+
+        <img src="https://s7d1.scene7.com/is/image/mcdonalds/mcdonalds-The-BBQ-Chicken-Bacon-One-Grilled-Feb-Promo:product-header-desktop?wid=829&hei=455&dpr=off" alt="Grilled BBQ & Bacon Wrap from McDonald's" class="food-image">
+
+        <p>The grilled version swaps the crispy strips for seasoned grilled chicken breast. It is noticeably lighter and packs more protein per serving. If you are looking for a lower calorie option, this wrap at <strong>364 kcal</strong> is the one to go for.</p>
+
+        <h3>Nutritional Information (Grilled)</h3>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Per Portion</th>
+                        <th>% RI (Adult)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Energy (kcal)</td>
+                        <td>364</td>
+                        <td>18%</td>
+                    </tr>
+                    <tr>
+                        <td>Protein</td>
+                        <td>31g</td>
+                        <td>63%</td>
+                    </tr>
+                    <tr>
+                        <td>Fat</td>
+                        <td>7.6g</td>
+                        <td>11%</td>
+                    </tr>
+                    <tr>
+                        <td>Saturated Fat</td>
+                        <td>1.7g</td>
+                        <td>8%</td>
+                    </tr>
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>40g</td>
+                        <td>16%</td>
+                    </tr>
+                    <tr>
+                        <td>Sugar</td>
+                        <td>6.0g</td>
+                        <td>7%</td>
+                    </tr>
+                    <tr>
+                        <td>Fibre</td>
+                        <td>3.6g</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Salt</td>
+                        <td>1.7g</td>
+                        <td>29%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Calorie Breakdown by Ingredient (Grilled)</h3>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Calories (kcal)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tortilla</td>
+                        <td>170</td>
+                    </tr>
+                    <tr>
+                        <td>Grilled Chicken</td>
+                        <td>111</td>
+                    </tr>
+                    <tr>
+                        <td>Cool Mayo</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>Smoky BBQ Sauce</td>
+                        <td>24</td>
+                    </tr>
+                    <tr>
+                        <td>Bacon</td>
+                        <td>23</td>
+                    </tr>
+                    <tr>
+                        <td>Tomato Slice</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Lettuce</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Crispy vs Grilled: Which One Should You Choose?</h2>
+        <p>Choosing between the two depends on your priorities. The crispy wrap offers a richer, crunchier experience with 477 kcal. The grilled wrap is lighter at 364 kcal, has less than half the fat, and provides 31g of protein compared to 23g in the crispy version. If you are focused on fitness or watching your calorie intake, the grilled option is the smarter pick.</p>
+
+        <h2>Allergen Information</h2>
+        <p>Both versions of the BBQ & Bacon Wrap contain wheat, celery, egg, and mustard. They may also contain traces of milk, sesame seeds, barley, and rye. All tortilla wraps are toasted in the same toaster as sesame seed buns. McDonald's prepares food in shared kitchens, so they cannot guarantee any meal is completely allergen free. Always speak to restaurant staff if you have specific dietary concerns.</p>
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <span class="faq-question">What is McDonald's Wrap of the Day on Tuesday?</span>
+            <p>The BBQ & Bacon Wrap is served as the Wrap of the Day every Tuesday. It is available in both crispy and grilled chicken options.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">How many calories are in Tuesday's wrap at McDonald's?</span>
+            <p>The crispy BBQ & Bacon Wrap has 477 kcal and the grilled version has 364 kcal.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">Is the BBQ & Bacon Wrap available on other days?</span>
+            <p>Yes. It is also the Wrap of the Day on Thursday. You can order it on other days as well, but at the full menu price.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">Is the Wrap of the Day discount available on delivery?</span>
+            <p>No. The McDonald's Wrap of the Day Tuesday discount is only available for in store and drive through orders. It does not apply to McDelivery.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">What allergens are in the BBQ & Bacon Wrap?</span>
+            <p>The wrap contains wheat, celery, egg, and mustard. It may also have traces of milk, sesame, barley, and rye.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">Which is healthier, crispy or grilled?</span>
+            <p>The grilled version is the healthier choice. It has 113 fewer calories, significantly less fat, and 8g more protein than the crispy version.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">Does the BBQ & Bacon Wrap contain nuts?</span>
+            <p>There are no nut or peanut ingredients in this wrap. However, McDonald's cannot guarantee the food is completely nut free due to shared kitchen equipment.</p>
+        </div>
+
+        <div class="faq-item">
+            <span class="faq-question">What time can I order the Wrap of the Day?</span>
+            <p>The Wrap of the Day is available from 11 AM onwards when the lunch menu starts. It is not available during breakfast hours.</p>
+        </div>
+
+        <h2>Final Thoughts</h2>
+        <p>The McDonald's Wrap of the Day Tuesday gives you a great chance to enjoy the BBQ & Bacon Wrap at a discounted price. Whether you prefer the crunchy bite of the crispy version or the lighter grilled option, now you have all the nutritional details to make the right choice. Save this page and come back every time you need a quick reference before your next Tuesday visit.</p>
+
+        <!-- Author Section -->
+        <div class="author-box" id="author">
+            <div class="author-avatar">E</div>
+            <div class="author-info">
+                <h3>About the Author: Eleanor Taste</h3>
+                <p>Eleanor is a London-based food analyst and senior editor with over a decade of experience tracking UK fast-food trends. She specialises in demystifying high-street menus to help consumers make smarter nutritional choices.</p>
+                <a href="#" class="social-link">Follow @EleanorEatsUK</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 WrapOfTheDay Guide. All rights reserved.</p>
+        <p>This is an independent guide and is not affiliated with McDonald's Corporation.</p>
+    </footer>
+
+</body>
+</html>
